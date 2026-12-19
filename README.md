@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36590424/README.md)
 # Quiz Table to Picture
 
 A small Python tool that turns the quiz tables in an Excel sheet into clean pictures and files each one in the right folder, automatically.
